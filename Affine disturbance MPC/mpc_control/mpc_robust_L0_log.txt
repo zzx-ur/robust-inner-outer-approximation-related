@@ -1,0 +1,1389 @@
+Compiling p=9 robust solvers with L=0 (NO FEEDBACK)...
+Compilation done.
+
+============================================================
+SYSTEM PARAMETERS (L=0 VERSION)
+============================================================
+A = 
+[[1.  0.2]
+ [0.  1. ]]
+B = 
+[[0. ]
+ [0.2]]
+E = 
+[[1]
+ [1]]
+
+Q_diag = [1. 1.], R_diag = [0.01], P_diag = [10. 10.]
+
+State constraints: |x| <= [10. 10.]
+Input constraints: |u| <= [2.5]
+Disturbance bound: |w| <= 0.05
+Terminal set Omega: |x| <= [1.5 1.5]
+
+Cost horizon N = 5, Feasibility horizon p = 9
+Initial state x0 = [-5.8  4.6]
+============================================================
+
+============================================================
+STARTING SIMULATION (L=0 - NO DISTURBANCE FEEDBACK)
+============================================================
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+
+============================================================
+STEP 00
+============================================================
+Current state: x = [ -5.8000,   4.6000]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 9 (j=4)
+Optimal cost: 252.6045
+Applied control: u_0 = v_0 = -2.5000
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -2.5000
+  1 |    -2.5000
+  2 |    -2.5000
+  3 |    -2.5000
+  4 |    -2.5000
+  5 |     1.4255
+  6 |    -2.3627
+  7 |    -2.4322
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -5.8000 |     4.6000
+  1 |    -4.8800 |     4.1000
+  2 |    -4.0600 |     3.6000
+  3 |    -3.3400 |     3.1000
+  4 |    -2.7200 |     2.6000
+  5 |    -2.2000 |     2.1000
+  6 |    -1.7800 |     2.3851
+  7 |    -1.3030 |     1.9125
+  8 |    -0.9205 |     1.4261
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.012546
+Next state: x' = A*x + B*u + E*w = [-4.8925, 4.0875]
+  Constraints satisfied.
+
+============================================================
+STEP 01
+============================================================
+Current state: x = [ -4.8925,   4.0875]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 8 (j=3)
+Optimal cost: 172.5222
+Applied control: u_0 = v_0 = -2.5000
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -2.5000
+  1 |    -2.5000
+  2 |    -2.5000
+  3 |    -2.5000
+  4 |    -2.5000
+  5 |     1.9720
+  6 |    -2.4121
+  7 |    -2.4586
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -4.8925 |     4.0875
+  1 |    -4.0751 |     3.5875
+  2 |    -3.3576 |     3.0875
+  3 |    -2.7401 |     2.5875
+  4 |    -2.2226 |     2.0875
+  5 |    -1.8051 |     1.5875
+  6 |    -1.4876 |     1.9818
+  7 |    -1.0912 |     1.4994
+  8 |    -0.7913 |     1.0077
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.045071
+Next state: x' = A*x + B*u + E*w = [-4.0300, 3.6325]
+  Constraints satisfied.
+
+============================================================
+STEP 02
+============================================================
+Current state: x = [ -4.0300,   3.6325]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 7 (j=2)
+Optimal cost: 111.7350
+Applied control: u_0 = v_0 = -2.5000
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -2.5000
+  1 |    -2.5000
+  2 |    -2.5000
+  3 |    -2.5000
+  4 |    -2.5000
+  5 |     1.0220
+  6 |    -2.3878
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -4.0300 |     3.6325
+  1 |    -3.3035 |     3.1325
+  2 |    -2.6770 |     2.6325
+  3 |    -2.1505 |     2.1325
+  4 |    -1.7240 |     1.6325
+  5 |    -1.3975 |     1.1325
+  6 |    -1.1710 |     1.3369
+  7 |    -0.9036 |     0.8594
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.023199
+Next state: x' = A*x + B*u + E*w = [-3.2803, 3.1557]
+  Constraints satisfied.
+
+============================================================
+STEP 03
+============================================================
+Current state: x = [ -3.2803,   3.1557]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 6 (j=1)
+Optimal cost: 69.9416
+Applied control: u_0 = v_0 = -2.5000
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -2.5000
+  1 |    -2.5000
+  2 |    -2.5000
+  3 |    -2.5000
+  4 |    -2.5000
+  5 |    -2.1123
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -3.2803 |     3.1557
+  1 |    -2.6491 |     2.6557
+  2 |    -2.1180 |     2.1557
+  3 |    -1.6868 |     1.6557
+  4 |    -1.3557 |     1.1557
+  5 |    -1.1246 |     0.6557
+  6 |    -0.9934 |     0.2333
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.009866
+Next state: x' = A*x + B*u + E*w = [-2.6393, 2.6656]
+  Constraints satisfied.
+
+============================================================
+STEP 04
+============================================================
+Current state: x = [ -2.6393,   2.6656]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 10 (j=5)
+Optimal cost: 43.4451
+Applied control: u_0 = v_0 = -1.9977
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -1.9977
+  1 |    -2.5000
+  2 |    -2.5000
+  3 |    -2.5000
+  4 |    -2.5000
+  5 |     2.1411
+  6 |     1.7097
+  7 |    -0.7063
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -2.6393 |     2.6656
+  1 |    -2.1062 |     2.2661
+  2 |    -1.6529 |     1.7661
+  3 |    -1.2997 |     1.2661
+  4 |    -1.0465 |     0.7661
+  5 |    -0.8933 |     0.2661
+  6 |    -0.8401 |     0.6943
+  7 |    -0.7012 |     1.0362
+  8 |    -0.4940 |     0.8949
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.034398
+Next state: x' = A*x + B*u + E*w = [-2.1405, 2.2317]
+  Constraints satisfied.
+
+============================================================
+STEP 05
+============================================================
+Current state: x = [ -2.1405,   2.2317]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 6 (j=1)
+Optimal cost: 28.1021
+Applied control: u_0 = v_0 = -1.6054
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -1.6054
+  1 |    -1.5485
+  2 |    -2.4369
+  3 |    -2.5000
+  4 |    -2.5000
+  5 |    -0.5219
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -2.1405 |     2.2317
+  1 |    -1.6942 |     1.9106
+  2 |    -1.3121 |     1.6009
+  3 |    -0.9919 |     1.1135
+  4 |    -0.7692 |     0.6135
+  5 |    -0.6465 |     0.1135
+  6 |    -0.6238 |     0.0091
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.034401
+Next state: x' = A*x + B*u + E*w = [-1.7286, 1.8762]
+  Constraints satisfied.
+
+============================================================
+STEP 06
+============================================================
+Current state: x = [ -1.7286,   1.8762]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 18.2110
+Applied control: u_0 = v_0 = -1.8943
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -1.8943
+  1 |    -1.2071
+  2 |    -1.1327
+  3 |    -2.3781
+  4 |    -2.5000
+  5 |     1.2940
+  6 |     0.6842
+  7 |     0.0957
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -1.7286 |     1.8762
+  1 |    -1.3534 |     1.4973
+  2 |    -1.0539 |     1.2559
+  3 |    -0.8027 |     1.0294
+  4 |    -0.5969 |     0.5537
+  5 |    -0.4861 |     0.0537
+  6 |    -0.4754 |     0.3125
+  7 |    -0.4129 |     0.4494
+  8 |    -0.3230 |     0.4685
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.044192
+Next state: x' = A*x + B*u + E*w = [-1.3976, 1.4531]
+  Constraints satisfied.
+
+============================================================
+STEP 07
+============================================================
+Current state: x = [ -1.3976,   1.4531]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 9 (j=4)
+Optimal cost: 11.8336
+Applied control: u_0 = v_0 = -1.2645
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -1.2645
+  1 |    -0.9314
+  2 |    -0.8566
+  3 |    -1.5514
+  4 |    -2.5000
+  5 |     1.7673
+  6 |     0.9213
+  7 |    -0.9835
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -1.3976 |     1.4531
+  1 |    -1.1070 |     1.2002
+  2 |    -0.8669 |     1.0139
+  3 |    -0.6641 |     0.8426
+  4 |    -0.4956 |     0.5323
+  5 |    -0.3891 |     0.0323
+  6 |    -0.3827 |     0.3858
+  7 |    -0.3055 |     0.5701
+  8 |    -0.1915 |     0.3734
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.036618
+Next state: x' = A*x + B*u + E*w = [-1.0703, 1.2368]
+  Constraints satisfied.
+
+============================================================
+STEP 08
+============================================================
+Current state: x = [ -1.0703,   1.2368]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 7 (j=2)
+Optimal cost: 6.9765
+Applied control: u_0 = v_0 = -1.6877
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -1.6877
+  1 |    -0.8078
+  2 |    -0.5868
+  3 |    -0.7310
+  4 |    -2.3131
+  5 |     0.8482
+  6 |    -0.8450
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -1.0703 |     1.2368
+  1 |    -0.8230 |     0.8993
+  2 |    -0.6431 |     0.7377
+  3 |    -0.4956 |     0.6204
+  4 |    -0.3715 |     0.4742
+  5 |    -0.2766 |     0.0116
+  6 |    -0.2743 |     0.1812
+  7 |    -0.2381 |     0.0122
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.010112
+Next state: x' = A*x + B*u + E*w = [-0.8129, 0.9094]
+  Constraints satisfied.
+
+============================================================
+STEP 09
+============================================================
+Current state: x = [ -0.8129,   0.9094]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 4.0114
+Applied control: u_0 = v_0 = -1.1260
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -1.1260
+  1 |    -0.5914
+  2 |    -0.4460
+  3 |    -0.5611
+  4 |    -1.7781
+  5 |     0.6506
+  6 |     0.2978
+  7 |     0.0358
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.8129 |     0.9094
+  1 |    -0.6310 |     0.6842
+  2 |    -0.4941 |     0.5659
+  3 |    -0.3809 |     0.4767
+  4 |    -0.2856 |     0.3645
+  5 |    -0.2127 |     0.0089
+  6 |    -0.2109 |     0.1390
+  7 |    -0.1831 |     0.1986
+  8 |    -0.1434 |     0.2057
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.020807
+Next state: x' = A*x + B*u + E*w = [-0.6102, 0.7050]
+  Constraints satisfied.
+
+============================================================
+STEP 10
+============================================================
+Current state: x = [ -0.6102,   0.7050]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 2.2672
+Applied control: u_0 = v_0 = -0.9618
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.9618
+  1 |    -0.4605
+  2 |    -0.3345
+  3 |    -0.4167
+  4 |    -1.3186
+  5 |     0.4993
+  6 |     0.2113
+  7 |     0.0176
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.6102 |     0.7050
+  1 |    -0.4692 |     0.5127
+  2 |    -0.3666 |     0.4206
+  3 |    -0.2825 |     0.3537
+  4 |    -0.2118 |     0.2703
+  5 |    -0.1577 |     0.0066
+  6 |    -0.1564 |     0.1065
+  7 |    -0.1351 |     0.1487
+  8 |    -0.1054 |     0.1522
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.047942
+Next state: x' = A*x + B*u + E*w = [-0.5171, 0.4647]
+  Constraints satisfied.
+
+============================================================
+STEP 11
+============================================================
+Current state: x = [ -0.5171,   0.4647]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 1.6173
+Applied control: u_0 = v_0 = -0.1233
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.1233
+  1 |    -0.2922
+  2 |    -0.2852
+  3 |    -0.3796
+  4 |    -1.2130
+  5 |     0.4608
+  6 |     0.1924
+  7 |     0.0158
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.5171 |     0.4647
+  1 |    -0.4242 |     0.4401
+  2 |    -0.3361 |     0.3816
+  3 |    -0.2598 |     0.3246
+  4 |    -0.1949 |     0.2487
+  5 |    -0.1452 |     0.0061
+  6 |    -0.1440 |     0.0982
+  7 |    -0.1243 |     0.1367
+  8 |    -0.0970 |     0.1399
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.046991
+Next state: x' = A*x + B*u + E*w = [-0.3772, 0.4871]
+  Constraints satisfied.
+
+============================================================
+STEP 12
+============================================================
+Current state: x = [ -0.3772,   0.4871]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.8813
+Applied control: u_0 = v_0 = -0.8615
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.8615
+  1 |    -0.3225
+  2 |    -0.2061
+  3 |    -0.2474
+  4 |    -0.7783
+  5 |     0.3058
+  6 |     0.1185
+  7 |     0.0026
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.3772 |     0.4871
+  1 |    -0.2798 |     0.3147
+  2 |    -0.2168 |     0.2502
+  3 |    -0.1668 |     0.2090
+  4 |    -0.1250 |     0.1595
+  5 |    -0.0930 |     0.0039
+  6 |    -0.0923 |     0.0650
+  7 |    -0.0793 |     0.0887
+  8 |    -0.0615 |     0.0893
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.033244
+Next state: x' = A*x + B*u + E*w = [-0.2465, 0.3480]
+  Constraints satisfied.
+
+============================================================
+STEP 13
+============================================================
+Current state: x = [ -0.2465,   0.3480]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.3851
+Applied control: u_0 = v_0 = -0.7176
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.7176
+  1 |    -0.2327
+  2 |    -0.1344
+  3 |    -0.1558
+  4 |    -0.4873
+  5 |     0.1945
+  6 |     0.0722
+  7 |     0.0000
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.2465 |     0.3480
+  1 |    -0.1769 |     0.2045
+  2 |    -0.1360 |     0.1579
+  3 |    -0.1044 |     0.1311
+  4 |    -0.0782 |     0.0999
+  5 |    -0.0582 |     0.0024
+  6 |    -0.0578 |     0.0413
+  7 |    -0.0495 |     0.0558
+  8 |    -0.0383 |     0.0558
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.028766
+Next state: x' = A*x + B*u + E*w = [-0.2057, 0.1757]
+  Constraints satisfied.
+
+============================================================
+STEP 14
+============================================================
+Current state: x = [ -0.2057,   0.1757]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.2565
+Applied control: u_0 = v_0 = -0.0014
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.0014
+  1 |    -0.1095
+  2 |    -0.1135
+  3 |    -0.1528
+  4 |    -0.4890
+  5 |     0.1992
+  6 |     0.0709
+  7 |    -0.0025
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.2057 |     0.1757
+  1 |    -0.1705 |     0.1754
+  2 |    -0.1355 |     0.1535
+  3 |    -0.1047 |     0.1308
+  4 |    -0.0786 |     0.1003
+  5 |    -0.0585 |     0.0024
+  6 |    -0.0580 |     0.0423
+  7 |    -0.0496 |     0.0565
+  8 |    -0.0383 |     0.0559
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.031818
+Next state: x' = A*x + B*u + E*w = [-0.2024, 0.1436]
+  Constraints satisfied.
+
+============================================================
+STEP 15
+============================================================
+Current state: x = [ -0.2024,   0.1436]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.2518
+Applied control: u_0 = v_0 = 0.1511
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.1511
+  1 |    -0.0861
+  2 |    -0.1121
+  3 |    -0.1562
+  4 |    -0.5022
+  5 |     0.2012
+  6 |     0.0911
+  7 |     0.0149
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.2024 |     0.1436
+  1 |    -0.1736 |     0.1738
+  2 |    -0.1389 |     0.1566
+  3 |    -0.1076 |     0.1342
+  4 |    -0.0807 |     0.1029
+  5 |    -0.0601 |     0.0025
+  6 |    -0.0596 |     0.0427
+  7 |    -0.0511 |     0.0610
+  8 |    -0.0389 |     0.0639
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.031660
+Next state: x' = A*x + B*u + E*w = [-0.2053, 0.1422]
+  Constraints satisfied.
+
+============================================================
+STEP 16
+============================================================
+Current state: x = [ -0.2053,   0.1422]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.2598
+Applied control: u_0 = v_0 = 0.1717
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.1717
+  1 |    -0.0847
+  2 |    -0.1138
+  3 |    -0.1592
+  4 |    -0.5120
+  5 |     0.2046
+  6 |     0.0930
+  7 |     0.0154
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.2053 |     0.1422
+  1 |    -0.1769 |     0.1765
+  2 |    -0.1416 |     0.1595
+  3 |    -0.1097 |     0.1368
+  4 |    -0.0823 |     0.1050
+  5 |    -0.0613 |     0.0026
+  6 |    -0.0608 |     0.0435
+  7 |    -0.0521 |     0.0621
+  8 |    -0.0397 |     0.0652
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.019576
+Next state: x' = A*x + B*u + E*w = [-0.1964, 0.1569]
+  Constraints satisfied.
+
+============================================================
+STEP 17
+============================================================
+Current state: x = [ -0.1964,   0.1569]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.2349
+Applied control: u_0 = v_0 = 0.0554
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.0554
+  1 |    -0.0965
+  2 |    -0.1086
+  3 |    -0.1481
+  4 |    -0.4749
+  5 |     0.1941
+  6 |     0.0685
+  7 |    -0.0030
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1964 |     0.1569
+  1 |    -0.1651 |     0.1680
+  2 |    -0.1315 |     0.1487
+  3 |    -0.1017 |     0.1270
+  4 |    -0.0763 |     0.0974
+  5 |    -0.0568 |     0.0024
+  6 |    -0.0564 |     0.0412
+  7 |    -0.0481 |     0.0549
+  8 |    -0.0372 |     0.0543
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.002476
+Next state: x' = A*x + B*u + E*w = [-0.1626, 0.1705]
+  Constraints satisfied.
+
+============================================================
+STEP 18
+============================================================
+Current state: x = [ -0.1626,   0.1705]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.1598
+Applied control: u_0 = v_0 = -0.1657
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.1657
+  1 |    -0.1099
+  2 |    -0.0894
+  3 |    -0.1145
+  4 |    -0.3639
+  5 |     0.1471
+  6 |     0.0655
+  7 |     0.0094
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1626 |     0.1705
+  1 |    -0.1285 |     0.1373
+  2 |    -0.1010 |     0.1154
+  3 |    -0.0779 |     0.0975
+  4 |    -0.0584 |     0.0746
+  5 |    -0.0435 |     0.0018
+  6 |    -0.0432 |     0.0312
+  7 |    -0.0369 |     0.0443
+  8 |    -0.0280 |     0.0462
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.006805
+Next state: x' = A*x + B*u + E*w = [-0.1353, 0.1305]
+  Constraints satisfied.
+
+============================================================
+STEP 19
+============================================================
+Current state: x = [ -0.1353,   0.1305]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.1105
+Applied control: u_0 = v_0 = -0.0788
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.0788
+  1 |    -0.0830
+  2 |    -0.0745
+  3 |    -0.0975
+  4 |    -0.3109
+  5 |     0.1194
+  6 |     0.0485
+  7 |     0.0035
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1353 |     0.1305
+  1 |    -0.1092 |     0.1148
+  2 |    -0.0862 |     0.0981
+  3 |    -0.0666 |     0.0832
+  4 |    -0.0500 |     0.0637
+  5 |    -0.0372 |     0.0016
+  6 |    -0.0369 |     0.0254
+  7 |    -0.0318 |     0.0351
+  8 |    -0.0248 |     0.0358
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.020877
+Next state: x' = A*x + B*u + E*w = [-0.1301, 0.0939]
+  Constraints satisfied.
+
+============================================================
+STEP 20
+============================================================
+Current state: x = [ -0.1301,   0.0939]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.1039
+Applied control: u_0 = v_0 = 0.0889
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.0889
+  1 |    -0.0565
+  2 |    -0.0720
+  3 |    -0.1001
+  4 |    -0.3216
+  5 |     0.1292
+  6 |     0.0582
+  7 |     0.0094
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1301 |     0.0939
+  1 |    -0.1113 |     0.1117
+  2 |    -0.0890 |     0.1004
+  3 |    -0.0689 |     0.0860
+  4 |    -0.0517 |     0.0659
+  5 |    -0.0385 |     0.0016
+  6 |    -0.0382 |     0.0274
+  7 |    -0.0327 |     0.0391
+  8 |    -0.0249 |     0.0410
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.011185
+Next state: x' = A*x + B*u + E*w = [-0.1001, 0.1228]
+  Constraints satisfied.
+
+============================================================
+STEP 21
+============================================================
+Current state: x = [ -0.1001,   0.1228]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.0615
+Applied control: u_0 = v_0 = -0.1952
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.1952
+  1 |    -0.0808
+  2 |    -0.0548
+  3 |    -0.0669
+  4 |    -0.2112
+  5 |     0.0807
+  6 |     0.0331
+  7 |     0.0026
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1001 |     0.1228
+  1 |    -0.0755 |     0.0838
+  2 |    -0.0588 |     0.0676
+  3 |    -0.0452 |     0.0567
+  4 |    -0.0339 |     0.0433
+  5 |    -0.0253 |     0.0011
+  6 |    -0.0250 |     0.0172
+  7 |    -0.0216 |     0.0238
+  8 |    -0.0168 |     0.0244
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.036051
+Next state: x' = A*x + B*u + E*w = [-0.1116, 0.0478]
+  Constraints satisfied.
+
+============================================================
+STEP 22
+============================================================
+Current state: x = [ -0.1116,   0.0478]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.0810
+Applied control: u_0 = v_0 = 0.2471
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.2471
+  1 |    -0.0243
+  2 |    -0.0622
+  3 |    -0.0924
+  4 |    -0.2995
+  5 |     0.1197
+  6 |     0.0546
+  7 |     0.0097
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1116 |     0.0478
+  1 |    -0.1020 |     0.0972
+  2 |    -0.0826 |     0.0923
+  3 |    -0.0641 |     0.0799
+  4 |    -0.0482 |     0.0614
+  5 |    -0.0359 |     0.0015
+  6 |    -0.0356 |     0.0254
+  7 |    -0.0305 |     0.0364
+  8 |    -0.0232 |     0.0383
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.020786
+Next state: x' = A*x + B*u + E*w = [-0.1228, 0.0764]
+  Constraints satisfied.
+
+============================================================
+STEP 23
+============================================================
+Current state: x = [ -0.1228,   0.0764]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.0941
+Applied control: u_0 = v_0 = 0.1478
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.1478
+  1 |    -0.0443
+  2 |    -0.0682
+  3 |    -0.0969
+  4 |    -0.3125
+  5 |     0.1174
+  6 |     0.0494
+  7 |     0.0054
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1228 |     0.0764
+  1 |    -0.1075 |     0.1060
+  2 |    -0.0864 |     0.0971
+  3 |    -0.0669 |     0.0835
+  4 |    -0.0502 |     0.0641
+  5 |    -0.0374 |     0.0016
+  6 |    -0.0371 |     0.0250
+  7 |    -0.0321 |     0.0349
+  8 |    -0.0251 |     0.0360
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.013364
+Next state: x' = A*x + B*u + E*w = [-0.1209, 0.0926]
+  Constraints satisfied.
+
+============================================================
+STEP 24
+============================================================
+Current state: x = [ -0.1209,   0.0926]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.0893
+Applied control: u_0 = v_0 = 0.0549
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.0549
+  1 |    -0.0564
+  2 |    -0.0669
+  3 |    -0.0920
+  4 |    -0.2952
+  5 |     0.1182
+  6 |     0.0533
+  7 |     0.0085
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1209 |     0.0926
+  1 |    -0.1024 |     0.1036
+  2 |    -0.0817 |     0.0923
+  3 |    -0.0632 |     0.0789
+  4 |    -0.0474 |     0.0605
+  5 |    -0.0353 |     0.0015
+  6 |    -0.0350 |     0.0251
+  7 |    -0.0300 |     0.0358
+  8 |    -0.0229 |     0.0375
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.004393
+Next state: x' = A*x + B*u + E*w = [-0.1068, 0.0992]
+  Constraints satisfied.
+
+============================================================
+STEP 25
+============================================================
+Current state: x = [ -0.1068,   0.0992]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.0689
+Applied control: u_0 = v_0 = -0.0422
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.0422
+  1 |    -0.0627
+  2 |    -0.0588
+  3 |    -0.0778
+  4 |    -0.2482
+  5 |     0.1001
+  6 |     0.0448
+  7 |     0.0067
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.1068 |     0.0992
+  1 |    -0.0869 |     0.0907
+  2 |    -0.0688 |     0.0782
+  3 |    -0.0532 |     0.0664
+  4 |    -0.0399 |     0.0509
+  5 |    -0.0297 |     0.0012
+  6 |    -0.0295 |     0.0213
+  7 |    -0.0252 |     0.0302
+  8 |    -0.0192 |     0.0316
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.028518
+Next state: x' = A*x + B*u + E*w = [-0.0584, 0.1193]
+  Constraints satisfied.
+
+============================================================
+STEP 26
+============================================================
+Current state: x = [ -0.0584,   0.1193]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.0267
+Applied control: u_0 = v_0 = -0.3617
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.3617
+  1 |    -0.0823
+  2 |    -0.0314
+  3 |    -0.0296
+  4 |    -0.0891
+  5 |     0.0352
+  6 |     0.0137
+  7 |     0.0001
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.0584 |     0.1193
+  1 |    -0.0346 |     0.0469
+  2 |    -0.0252 |     0.0305
+  3 |    -0.0191 |     0.0242
+  4 |    -0.0143 |     0.0183
+  5 |    -0.0106 |     0.0004
+  6 |    -0.0105 |     0.0075
+  7 |    -0.0090 |     0.0102
+  8 |    -0.0070 |     0.0102
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.030033
+Next state: x' = A*x + B*u + E*w = [-0.0646, 0.0169]
+  Constraints satisfied.
+
+============================================================
+STEP 27
+============================================================
+Current state: x = [ -0.0646,   0.0169]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 12 (j=7)
+Optimal cost: 0.0285
+Applied control: u_0 = v_0 = 0.1992
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |     0.1992
+  1 |    -0.0061
+  2 |    -0.0361
+  3 |    -0.0556
+  4 |    -0.1812
+  5 |     0.0734
+  6 |     0.0328
+  7 |     0.0051
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.0646 |     0.0169
+  1 |    -0.0612 |     0.0567
+  2 |    -0.0499 |     0.0555
+  3 |    -0.0388 |     0.0483
+  4 |    -0.0291 |     0.0371
+  5 |    -0.0217 |     0.0009
+  6 |    -0.0215 |     0.0156
+  7 |    -0.0184 |     0.0221
+  8 |    -0.0140 |     0.0232
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.001423
+Next state: x' = A*x + B*u + E*w = [-0.0598, 0.0581]
+  Constraints satisfied.
+
+============================================================
+STEP 28
+============================================================
+Current state: x = [ -0.0598,   0.0581]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.0216
+Applied control: u_0 = v_0 = -0.0371
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.0371
+  1 |    -0.0370
+  2 |    -0.0329
+  3 |    -0.0430
+  4 |    -0.1371
+  5 |     0.0517
+  6 |     0.0215
+  7 |     0.0023
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.0598 |     0.0581
+  1 |    -0.0482 |     0.0507
+  2 |    -0.0380 |     0.0433
+  3 |    -0.0294 |     0.0367
+  4 |    -0.0220 |     0.0281
+  5 |    -0.0164 |     0.0007
+  6 |    -0.0163 |     0.0110
+  7 |    -0.0141 |     0.0153
+  8 |    -0.0110 |     0.0158
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = 0.009241
+Next state: x' = A*x + B*u + E*w = [-0.0389, 0.0600]
+  Constraints satisfied.
+
+============================================================
+STEP 29
+============================================================
+Current state: x = [ -0.0389,   0.0600]
+
+--- MPC Solution ---
+Optimal horizon: N+j = 13 (j=8)
+Optimal cost: 0.0099
+Applied control: u_0 = v_0 = -0.1393
+
+--- Nominal Control Sequence v_k ---
+  k |        v_k
+------------------
+  0 |    -0.1393
+  1 |    -0.0404
+  2 |    -0.0212
+  3 |    -0.0236
+  4 |    -0.0734
+  5 |     0.0283
+  6 |     0.0115
+  7 |     0.0008
+
+--- Predicted Nominal State Trajectory X_k ---
+  k |         x1 |         x2
+------------------------------
+  0 |    -0.0389 |     0.0600
+  1 |    -0.0269 |     0.0321
+  2 |    -0.0205 |     0.0240
+  3 |    -0.0157 |     0.0198
+  4 |    -0.0118 |     0.0150
+  5 |    -0.0088 |     0.0004
+  6 |    -0.0087 |     0.0060
+  7 |    -0.0075 |     0.0083
+  8 |    -0.0058 |     0.0085
+
+--- Feedback Gain Matrix L (lower triangular, non-zero entries) ---
+   (i,j) |       L[i,j] |     |L|*barw
+--------------------------------------
+  (All L entries are zero or near-zero)
+
+--- Actual System Evolution ---
+Actual disturbance (random): w = -0.045355
+Next state: x' = A*x + B*u + E*w = [-0.0723, -0.0133]
+  Constraints satisfied.
+
+============================================================
+SIMULATION COMPLETE
+============================================================
+
+--- Summary Statistics ---
+Total simulation steps: 30
+Final state: [-0.0723, -0.0133]
+Max |x1|: 5.8000, Max |x2|: 4.6000
+Max |u|: 2.5000
+Disturbance range: [-0.047942, 0.046991]
+Final state in terminal set Omega: True
+
+Plot saved as mpc_robust_L0.png
